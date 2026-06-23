@@ -1,0 +1,31 @@
+20:59:00.256 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection-Parsing relationship: /xl/worksheets/_rels/sheet1.xml.rels
+20:59:00.275 [main] DEBUG org.apache.poi.openxml4j.opc.PackageRelationshipCollection-Parsing relationship: /_rels/.rels
+20:59:00.454 [main] INFO  testcases.TC003_LoginDDT-Starting TC003_LoginTest
+20:59:03.076 [main] INFO  testcases.TC003_LoginDDT-***Finished TC003_LoginDDT***
+20:59:03.083 [main] INFO  testcases.TC003_LoginDDT-Starting TC003_LoginTest
+20:59:05.049 [main] INFO  testcases.TC003_LoginDDT-Starting TC003_LoginTest
+20:59:06.943 [main] INFO  testcases.TC003_LoginDDT-Starting TC003_LoginTest
+20:59:18.128 [main] INFO  testcases.TC003_LoginDDT-***Finished TC003_LoginDDT***
+20:59:18.129 [main] INFO  testcases.TC003_LoginDDT-Starting TC003_LoginTest
+20:59:19.971 [main] INFO  testcases.TC003_LoginDDT-***Finished TC003_LoginDDT***
+21:00:56.180 [main] INFO  testcases.TC001AccountRegistration-********** Starting TC001_AccountRegistrationTest*********
+21:00:56.226 [main] INFO  testcases.TC001AccountRegistration-********** Clicked on MyAccount Link *********
+21:00:58.970 [main] ERROR testcases.TC001AccountRegistration-Test failed
+21:00:58.970 [main] DEBUG testcases.TC001AccountRegistration-Error in test case
+21:01:05.220 [main] INFO  testcases.LoginTest-Test Case started
+21:01:05.224 [main] INFO  testcases.LoginTest-Click on My Account page
+21:01:05.400 [main] INFO  testcases.LoginTest-Click on Login page
+21:03:57.917 [main] INFO  testcases.TC001AccountRegistration-********** Starting TC001_AccountRegistrationTest*********
+21:03:57.975 [main] INFO  testcases.TC001AccountRegistration-********** Clicked on MyAccount Link *********
+21:04:00.866 [main] ERROR testcases.TC001AccountRegistration-Test failed
+21:04:00.866 [main] DEBUG testcases.TC001AccountRegistration-Error in test case
+21:04:07.036 [main] INFO  testcases.LoginTest-Test Case started
+21:04:07.036 [main] INFO  testcases.LoginTest-Click on My Account page
+21:04:07.250 [main] INFO  testcases.LoginTest-Click on Login page
+21:06:01.611 [main] INFO  testcases.TC001AccountRegistration-********** Starting TC001_AccountRegistrationTest*********
+21:06:01.673 [main] INFO  testcases.TC001AccountRegistration-********** Clicked on MyAccount Link *********
+21:06:05.304 [main] ERROR testcases.TC001AccountRegistration-Test failed
+21:06:05.304 [main] DEBUG testcases.TC001AccountRegistration-Error in test case
+21:06:12.591 [main] INFO  testcases.LoginTest-Test Case started
+21:06:12.593 [main] INFO  testcases.LoginTest-Click on My Account page
+21:06:12.834 [main] INFO  testcases.LoginTest-Click on Login page
