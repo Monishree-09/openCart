@@ -7,7 +7,7 @@
         <parameter name="browser" value="chrome"></parameter>
         <classes>
             <!--<class name="testcases.TC001AccountRegistration"/>-->
-            <class name="testcases.TC003_LoginDDT"/>
+            <class name="testcases.TC001AccountRegistration"/>
         </classes>
     </test>
 </suite>
